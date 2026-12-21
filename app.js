@@ -3,7 +3,7 @@
    ===================================================== */
 
 const STORAGE_KEY_RECS = "hokkaido_26JHD28ITK_recs_v1";
-const STORAGE_KEY_PACK = "hokkaido_26JHD28ITK_pack_v1";
+const STORAGE_KEY_PACK = "hokkaido_26JHD28ITK_pack_v2";
 
 const ITINERARY_DATA = [
   {
@@ -245,7 +245,7 @@ const ITINERARY_DATA = [
       dinner: "三大螃蟹吃到飽＋酒水無限暢飲 (¥7,500)",
       selfPayMeals: []
     },
-    hotel: "札幌 APA 飯店",
+    hotel: "APA HOTEL & RESORT SAPPORO（札幌南區川沿）",
     notice: "⚠️ 重要提醒：百年女子修道院預計每年 12/30～1/2 休園（恰逢今日），若遇休園將於原地欣賞歐式紅磚外觀與庭園雪景，不入資料館。",
     stops: [
       {
@@ -343,24 +343,24 @@ const ITINERARY_DATA = [
       },
       {
         id: "d3-s5",
-        name: "札幌晚餐：三大螃蟹吃到飽＋酒水暢飲 & 札幌 APA",
+        name: "札幌晚餐：三大螃蟹吃到飽＋酒水暢飲 & APA 渡假飯店連泊",
         visitType: "特色美食＋連泊",
         visitClass: "special",
-        subtitle: "全團最期待的味蕾盛宴！帝王蟹、松葉蟹、毛蟹一次滿足，加上酒水飲料無限暢飲。",
-        mapQuery: "札幌 すすきの",
-        tip: "吃蟹小撇步：用剪刀沿蟹腳兩側各剪一刀，就能輕鬆拉出完整大塊蟹肉！另外 APA 連住兩晚，今晚可以安心攤開行李不用重收。",
+        subtitle: "全團最期待的味蕾盛宴！帝王蟹、松葉蟹、毛蟹一次滿足，晚上入住附大浴場與露天風呂的 APA Hotel & Resort Sapporo（連泊兩晚）。",
+        mapQuery: "APA HOTEL & RESORT SAPPORO 北海道札幌市南区川沿4条2丁目",
+        tip: "吃蟹小撇步：用剪刀沿蟹腳兩側各剪一刀，就能輕鬆拉出完整大塊蟹肉！APA 渡假飯店位於札幌南區川沿，館內就有寬敞大浴場可以泡湯，且連住兩晚不用天天收行李。",
         mustDo: [
           "主攻「帝王蟹（飽滿多汁）、松葉蟹（細緻鮮甜）、毛蟹（蟹膏濃郁）」三大名蟹吃到飽",
           "搭配北海道限定生啤酒（Sapporo Classic）或無酒精飲料無限暢飲舉杯慶祝",
-          "回飯店前順路逛北海道限定便利商店「Seicomart」，買熱騰騰現做熟食或哈密瓜霜淇淋當宵夜"
+          "回飯店後去 APA 館內大浴場＆露天風呂泡湯放鬆，或順路逛附近便利商店買宵夜／北海道哈密瓜霜淇淋"
         ],
         mustPhoto: [
           "滿盤堆高高的三大蟹腳霸氣開吃照＋全桌舉杯乾杯照",
-          "札幌市區夜晚飄雪霓虹街景"
+          "札幌市區夜晚飄雪霓虹街景與飯店跨年裝飾"
         ],
         mustVisit: [
-          "北海道限定超商 Seicomart（必買哈密瓜霜淇淋、現烤可頌）",
-          "薄野 / 狸小路商店街（視飯店位置與自由時間散步補貨）"
+          "APA Hotel & Resort Sapporo 館內大浴場與飯店商店",
+          "北海道限定超商 Seicomart / 飯店周邊便利商店（買宵夜與隔日飲品）"
         ]
       }
     ]
@@ -378,7 +378,7 @@ const ITINERARY_DATA = [
       dinner: "方便逛街・敬請自理（推薦 Outlet 美食街）",
       selfPayMeals: ["lunch", "dinner"]
     },
-    hotel: "札幌 APA 飯店（續住）",
+    hotel: "APA HOTEL & RESORT SAPPORO（續住）",
     notice: "① 今日午、晚餐自理，已於下方精選小樽與三井 Outlet 必吃口袋名單！② 12/31 適逢日本除夕（大晦日），三井 Outlet 與部分店家可能提早打烊，請務必留意導遊集合時間。",
     stops: [
       {
@@ -587,21 +587,78 @@ const ITINERARY_DATA = [
   }
 ];
 
-const PACKING_ITEMS = [
-  { id: "p1", text: "護照正本（效期 6 個月以上）＋身分證／影本" },
-  { id: "p2", text: "Visit Japan Web 提前填寫並截圖 QR Code" },
-  { id: "p3", text: "日幣現金（含 Day 4 自理餐、小攤販、投幣與神宮賽錢 5 円）" },
-  { id: "p4", text: "海外回饋信用卡＋台幣 NT$1,500 現金（5 日小費）" },
-  { id: "p5", text: "防風防水羽絨外套 / 滑雪外套（抗函館山強風必備）" },
-  { id: "p6", text: "洋蔥式內搭：發熱衣褲＋刷毛中層（室內暖氣很強！）" },
-  { id: "p7", text: "防滑防水雪靴＋簡易冰爪（地獄谷、小樽結冰路超實用）" },
-  { id: "p8", text: "毛帽（遮耳）、圍巾、防水觸控手套、厚羊毛襪" },
-  { id: "p9", text: "貼式＆手握式暖暖包（放口袋也能幫手機保暖防掉電）" },
-  { id: "p10", text: "高保濕乳液、護唇膏、護手霜（北海道冬季室內極乾燥）" },
-  { id: "p11", text: "行動電源（2026 新規：每人最多 2 顆且須隨身，機上禁用）" },
-  { id: "p12", text: "日本上網 SIM 卡 / eSIM / Wi-Fi 機、充電線、折疊購物袋" },
-  { id: "p13", text: "墨鏡（雪地陽光反射強，保護眼睛）＆個人常備藥品" },
-  { id: "p14", text: "透明夾鏈袋＆泡溫泉用小提袋（泡湯裝房卡與小毛巾）" }
+const PACKING_GROUPS = [
+  {
+    group: "💳 證件與財務",
+    items: [
+      { id: "p01", text: "護照", bags: ["carry"], bagLabels: [{ type: "carry", label: "隨身包包" }] },
+      { id: "p02", text: "日幣現鈔＋零錢包（另備台幣 NT$1,500 小費現金）", bags: ["carry"], bagLabels: [{ type: "carry", label: "隨身包包" }] },
+      { id: "p03", text: "信用卡（不同銀行 2 張）", bags: ["carry"], bagLabels: [{ type: "carry", label: "隨身包包" }] },
+      { id: "p04", text: "手機＋手機掛繩（綁 eSIM）", bags: ["carry"], bagLabels: [{ type: "carry", label: "隨身包包" }] }
+    ]
+  },
+  {
+    group: "🧥 衣物配件",
+    items: [
+      { id: "p05", text: "防風防水羽絨外套 / 大衣 × 1 件", bags: ["wear"], bagLabels: [{ type: "wear", label: "穿身上" }] },
+      { id: "p06", text: "中層上衣（毛衣／大學 T）× 3 件", bags: ["checked"], bagLabels: [{ type: "checked", label: "行李箱" }] },
+      { id: "p07", text: "一般款發熱衣 × 3～4 件", bags: ["checked"], bagLabels: [{ type: "checked", label: "行李箱" }] },
+      { id: "p08", text: "下著（防風寬褲／長裙／褲襪）× 2～3 件", bags: ["checked"], bagLabels: [{ type: "checked", label: "行李箱" }] },
+      { id: "p09", text: "貼身內衣褲 × 5 套", bags: ["checked"], bagLabels: [{ type: "checked", label: "行李箱" }] },
+      { id: "p10", text: "一般厚度的棉襪／厚毛襪 × 4～5 雙", bags: ["checked"], bagLabels: [{ type: "checked", label: "行李箱" }] },
+      {
+        id: "p11",
+        text: "迪卡儂 NH500 防水刷毛雪靴 × 1 雙（穿身上）＋輕便拖鞋（行李箱）",
+        bags: ["wear", "checked"],
+        bagLabels: [
+          { type: "wear", label: "雪靴穿身上" },
+          { type: "checked", label: "拖鞋行李箱" }
+        ]
+      },
+      { id: "p12", text: "遮耳毛帽 × 1 頂、圍巾 × 1 條", bags: ["carry"], bagLabels: [{ type: "carry", label: "隨身包包" }] },
+      { id: "p13", text: "防風防水觸控手套 × 1 雙", bags: ["carry"], bagLabels: [{ type: "carry", label: "隨身包包" }] }
+    ]
+  },
+  {
+    group: "🔌 3C 與抗寒",
+    items: [
+      { id: "p14", text: "充電線＋充電頭", bags: ["checked"], bagLabels: [{ type: "checked", label: "行李箱" }] },
+      { id: "p15", text: "保溫瓶（過安檢前請先倒空）", bags: ["carry"], bagLabels: [{ type: "carry", label: "隨身包包" }] },
+      {
+        id: "p16",
+        text: "行動電源（限帶 2 顆放隨身、機上禁用）＋暖暖包（少量隨身、大量放行李箱）",
+        bags: ["carry", "checked"],
+        bagLabels: [
+          { type: "carry", label: "隨身包包" },
+          { type: "checked", label: "大量暖暖包行李箱" }
+        ]
+      },
+      { id: "p17", text: "眼鏡＋重複使用型防霧眼鏡布＋太陽眼鏡＋隱形眼鏡＋眼藥水", bags: ["carry"], bagLabels: [{ type: "carry", label: "隨身包包" }] }
+    ]
+  },
+  {
+    group: "🧴 保濕與藥品",
+    items: [
+      { id: "p18", text: "凡士林、護手霜（隨身單瓶須 100ml 以下）", bags: ["carry"], bagLabels: [{ type: "carry", label: "隨身包包" }] },
+      { id: "p19", text: "盥洗用品（洗面乳、卸妝乳、牙刷膏、刮鬍刀、牙線棒、化妝水、棉花棒、髮夾、梳子、髮圈、面膜、搓澡巾、洗髮乳、髮膠）／適膚樂高保濕乳液／化妝包", bags: ["checked"], bagLabels: [{ type: "checked", label: "行李箱" }] },
+      { id: "p20", text: "個人常備藥（感冒、止痛、腸胃、暈車藥、OK 繃）", bags: ["carry"], bagLabels: [{ type: "carry", label: "隨身包包" }] },
+      { id: "p21", text: "口罩數個", bags: ["carry"], bagLabels: [{ type: "carry", label: "隨身包包" }] }
+    ]
+  },
+  {
+    group: "🎒 其他必備與收納",
+    items: [
+      { id: "p22", text: "隨身面紙＋護墊＋小垃圾袋＋折疊購物袋＋雨傘＋行李秤＋飲料提袋", bags: ["carry"], bagLabels: [{ type: "carry", label: "隨身包包" }] },
+      { id: "p23", text: "衣物壓縮袋＋保冰袋＋汙衣袋", bags: ["checked"], bagLabels: [{ type: "checked", label: "行李箱" }] }
+    ]
+  },
+  {
+    group: "📸 拍照遊玩",
+    items: [
+      { id: "p24", text: "自拍棒＋路人魚（提醒：金屬大支或過長自拍棒建議改托運）", bags: ["carry"], bagLabels: [{ type: "carry", label: "隨身包包" }] },
+      { id: "p25", text: "雪夾（做雪球／鴨鴨玩雪超好玩！）", bags: ["checked"], bagLabels: [{ type: "checked", label: "行李箱" }] }
+    ]
+  }
 ];
 
 /* =====================================================
@@ -609,6 +666,7 @@ const PACKING_ITEMS = [
    ===================================================== */
 let activeDay = "all";
 let activeCategory = "all";
+let activeBagFilter = "all";
 let searchQuery = "";
 let snowEnabled = true;
 
@@ -857,20 +915,53 @@ function renderPackingList() {
   const badgeEl = document.getElementById("packing-progress");
   if (!listEl) return;
 
-  let done = 0;
-  listEl.innerHTML = PACKING_ITEMS.map((item) => {
-    const isChecked = !!checkedPack[item.id];
-    if (isChecked) done += 1;
+  let totalAll = 0;
+  let doneAll = 0;
+  PACKING_GROUPS.forEach((g) => {
+    g.items.forEach((item) => {
+      totalAll += 1;
+      if (checkedPack[item.id]) doneAll += 1;
+    });
+  });
+
+  const sectionsHtml = PACKING_GROUPS.map((g) => {
+    const filteredItems = g.items.filter((item) =>
+      activeBagFilter === "all" ? true : item.bags.includes(activeBagFilter)
+    );
+    if (filteredItems.length === 0) return "";
+
+    const itemsHtml = filteredItems
+      .map((item) => {
+        const isChecked = !!checkedPack[item.id];
+        const tagsHtml = item.bagLabels
+          .map((b) => `<span class="bag-tag ${b.type}">${b.label}</span>`)
+          .join("");
+        return `
+          <label class="pack-item ${isChecked ? "checked" : ""}">
+            <input type="checkbox" data-pack-id="${item.id}" ${isChecked ? "checked" : ""} />
+            <span class="pack-item-body">
+              <span class="pack-text">${item.text}</span>
+              <span class="pack-tags">${tagsHtml}</span>
+            </span>
+          </label>
+        `;
+      })
+      .join("");
+
     return `
-      <label class="pack-item ${isChecked ? "checked" : ""}">
-        <input type="checkbox" data-pack-id="${item.id}" ${isChecked ? "checked" : ""} />
-        <span>${item.text}</span>
-      </label>
+      <div class="pack-group">
+        <h4 class="pack-group-title">${g.group}</h4>
+        <div class="pack-group-list">${itemsHtml}</div>
+      </div>
     `;
-  }).join("");
+  })
+    .filter(Boolean)
+    .join("");
+
+  listEl.innerHTML = sectionsHtml;
 
   if (badgeEl) {
-    badgeEl.textContent = `${done} / ${PACKING_ITEMS.length} 已準備`;
+    badgeEl.textContent = `${doneAll} / ${totalAll} 已準備`;
   }
 }
 
@@ -956,6 +1047,16 @@ document.addEventListener("DOMContentLoaded", () => {
       updateProgressUI();
     });
   }
+
+  // Bag filter pills
+  document.querySelectorAll(".bag-pill").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".bag-pill").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeBagFilter = btn.dataset.bag;
+      renderPackingList();
+    });
+  });
 
   // Packing checkbox delegation
   const packingList = document.getElementById("packing-list");

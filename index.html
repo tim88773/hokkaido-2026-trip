@@ -80,9 +80,9 @@
       </div>
 
       <div class="hero-cta-row">
-        <a href="#itinerary" class="btn btn-primary">查看每日行程與攻略 ↓</a>
-        <a href="#flights" class="btn btn-outline">航班與行李規定</a>
-        <a href="#checklist" class="btn btn-outline">冬季必備清單</a>
+        <a href="#briefing" class="btn btn-primary">集合與領隊資訊 ↓</a>
+        <a href="#itinerary" class="btn btn-outline">每日行程與攻略</a>
+        <a href="#checklist" class="btn btn-outline">行李檢查清單</a>
         <a href="https://travel.liontravel.com/detail?NormGroupID=1d792041-5469-461d-9bf8-a754204232d1&GroupID=26JHD28ITK-K&Platform=APP" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">雄獅原行程頁 ↗</a>
       </div>
     </div>
@@ -122,14 +122,55 @@
       </div>
     </section>
 
+    <!-- Official Briefing: Meeting Time & Leader Info -->
+    <section id="briefing" class="section-block">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">OFFICIAL BRIEFING ・ 說明會確認資料</p>
+          <h2 class="section-title">集合時間・領隊與緊急聯絡</h2>
+        </div>
+        <span class="section-note">手機點擊電話號碼即可直接撥號</span>
+      </div>
+
+      <div class="briefing-grid">
+        <article class="briefing-card meeting-card">
+          <div class="briefing-card-badge">🚩 出發集合</div>
+          <div class="meeting-time-big">12/28（一）05:45</div>
+          <div class="meeting-place">📍 高雄小港國際機場・台灣虎航 櫃台</div>
+          <p class="briefing-subnote">起飛前 2.5 小時報到（IT260 08:15 起飛），起飛前 1 小時關櫃，請務必準時集合！</p>
+          <div class="contact-row">
+            <span>✈️ 高雄小港機場送機人員</span>
+            <a href="tel:0978506677" class="tel-pill">📞 0978-506-677</a>
+          </div>
+        </article>
+
+        <article class="briefing-card leader-card">
+          <div class="briefing-card-badge">👤 隨團領隊</div>
+          <div class="leader-name">王宏領 先生</div>
+          <p class="briefing-subnote">出發前或於日本旅遊期間若有任何突發狀況、找不到集合地點，請直接聯繫領隊。</p>
+          <div class="contact-list">
+            <div class="contact-row">
+              <span>🇹🇼 國內聯絡電話</span>
+              <a href="tel:+886928728085" class="tel-pill">📞 +886 0928-728-085</a>
+            </div>
+            <div class="contact-row">
+              <span>🇯🇵 國外聯絡電話（日本）</span>
+              <a href="tel:+819076491688" class="tel-pill">📞 +81 090-7649-1688</a>
+            </div>
+          </div>
+          <p class="dial-tip">💡 國際撥號：日本打回台灣撥 <code>010+886+區碼(去0)+號碼</code>；台灣打日本撥 <code>002+81+區碼(去0)+號碼</code></p>
+        </article>
+      </div>
+    </section>
+
     <!-- Flight & Hotel Overview -->
     <section id="flights" class="section-block">
       <div class="section-header">
         <div>
-          <p class="section-kicker">FLIGHT &amp; STAY OVERVIEW</p>
-          <h2 class="section-title">參考航班與住宿總覽</h2>
+          <p class="section-kicker">CONFIRMED FLIGHTS &amp; HOTELS</p>
+          <h2 class="section-title">確認航班與四晚住宿資訊</h2>
         </div>
-        <span class="section-note">最終航班時間以出發前 3–7 天行前說明會資料為準</span>
+        <span class="section-note">含完整日文地址與電話，填寫 Visit Japan Web 或搭車超方便</span>
       </div>
 
       <div class="flights-grid">
@@ -196,27 +237,37 @@
         </article>
       </div>
 
-      <!-- 4 Nights Hotel Strip -->
-      <div class="hotels-strip">
+      <!-- 4 Nights Hotel Strip (Confirmed from Briefing PDF) -->
+      <div class="hotels-strip confirmed-hotels">
         <div class="hotel-pill featured">
-          <span class="hotel-night">Night 1 ・ 12/28</span>
-          <strong>★ 登別 馬可波羅 溫泉飯店</strong>
-          <span>保證入住・四大泉質 31 種浴池</span>
+          <span class="hotel-night">Night 1 ・ 12/28 (一) 登別</span>
+          <strong>★ HOTEL MAHOROBA（登別馬可波羅）</strong>
+          <span class="hotel-meta">四大泉質 31 種浴池・保證入住溫泉</span>
+          <span class="hotel-addr">〒059-0551 北海道登別市登別温泉町65</span>
+          <div class="hotel-actions">
+            <a href="tel:+81143842211" class="hotel-chip">📞 +81-143-84-2211</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=HOTEL+MAHOROBA+登別温泉町65" target="_blank" rel="noopener noreferrer" class="hotel-chip">🗺️ 地圖</a>
+          </div>
         </div>
         <div class="hotel-pill featured">
-          <span class="hotel-night">Night 2 ・ 12/29</span>
-          <strong>★ 函館 平成館 溫泉飯店</strong>
-          <span>保證入住・湯之川海景溫泉</span>
+          <span class="hotel-night">Night 2 ・ 12/29 (二) 函館</span>
+          <strong>★ HEISEIKAN（函館平成館）</strong>
+          <span class="hotel-meta">湯之川海景溫泉・保證入住溫泉</span>
+          <span class="hotel-addr">〒042-0932 北海道函館市湯川町1丁目3-8</span>
+          <div class="hotel-actions">
+            <a href="tel:+81138592555" class="hotel-chip">📞 +81-138-59-2555</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=HEISEIKAN+函館市湯川町1丁目3-8" target="_blank" rel="noopener noreferrer" class="hotel-chip">🗺️ 地圖</a>
+          </div>
         </div>
         <div class="hotel-pill">
-          <span class="hotel-night">Night 3 ・ 12/30</span>
-          <strong>札幌 APA 飯店</strong>
-          <span>札幌市區連泊・便利舒適</span>
-        </div>
-        <div class="hotel-pill">
-          <span class="hotel-night">Night 4 ・ 12/31 跨年夜</span>
-          <strong>札幌 APA 飯店（續住）</strong>
-          <span>免收行李輕鬆玩跨年！</span>
+          <span class="hotel-night">Night 3 &amp; 4 ・ 12/30 (三)–12/31 (四) 連泊</span>
+          <strong>APA HOTEL &amp; RESORT SAPPORO</strong>
+          <span class="hotel-meta">札幌南區渡假飯店（館內附大浴場・兩晚免收行李！）</span>
+          <span class="hotel-addr">〒005-0804 北海道札幌市南区川沿4条2丁目</span>
+          <div class="hotel-actions">
+            <a href="tel:+81115713111" class="hotel-chip">📞 +81-11-571-3111</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=APA+HOTEL+%26+RESORT+SAPPORO+川沿4条2丁目" target="_blank" rel="noopener noreferrer" class="hotel-chip">🗺️ 地圖</a>
+          </div>
         </div>
       </div>
     </section>
@@ -258,45 +309,51 @@
       </div>
 
       <div class="prep-grid">
-        <!-- Interactive Packing Checklist -->
+        <!-- Interactive Packing Checklist (User's Exact Categorized List) -->
         <div class="prep-card">
           <div class="prep-card-header">
-            <h3>🧳 冬季防寒＆必帶物品清單</h3>
+            <h3>🧳 北海道 5 天 4 夜行李檢查清單 (12/28–1/1)</h3>
             <span id="packing-progress" class="prep-badge">0 / 0</span>
           </div>
-          <p class="prep-desc">12月底北海道氣溫約 <strong>-8°C 至 0°C</strong>（函館山頂體感可達 -12°C 以下），室內暖氣強，建議採「洋蔥式穿搭」方便穿脫。</p>
-          <div id="packing-list" class="packing-list"></div>
+          <p class="prep-desc">已依「<strong>隨身包包／穿身上／行李箱</strong>」分袋標註，點選即可自動紀錄進度（每位旅伴手機各自獨立儲存）！</p>
+          <div class="bag-filter-bar" role="group" aria-label="依放置位置篩選行李">
+            <button class="bag-pill active" data-bag="all" type="button">全部物品</button>
+            <button class="bag-pill" data-bag="carry" type="button">🎒 隨身包包</button>
+            <button class="bag-pill" data-bag="wear" type="button">🧥 穿身上</button>
+            <button class="bag-pill" data-bag="checked" type="button">🧳 行李箱</button>
+          </div>
+          <div id="packing-list" class="packing-groups"></div>
         </div>
 
         <!-- Important Practical Info -->
         <div class="prep-card">
           <div class="prep-card-header">
-            <h3>📌 參團須知與費用提醒</h3>
+            <h3>📌 說明會參團須知與安檢提醒</h3>
           </div>
           <ul class="info-list">
             <li>
               <strong>💵 導遊／領隊／司機小費（未含於團費）</strong>
-              <p>日本團建議每日新台幣 <strong>300 元</strong>，5 天合計 <strong>NT$1,500</strong>（請準備現金交予領隊；飯店床頭無須放小費）。</p>
+              <p>日本團建議每日新台幣 <strong>300 元</strong>，5 天合計 <strong>NT$1,500</strong>（請準備現金交予領隊；飯店床頭無須放小費，房內茶包免費，冰箱付費飲料須自付）。</p>
             </li>
             <li>
               <strong>🍜 需自理餐食（Day 4 午、晚餐）</strong>
-              <p>12/31 午餐在小樽（推薦海鮮丼、半雞、LeTAO/北菓樓甜點）、晚餐在三井 Outlet 美食街（拉麵、豚丼），建議先備好日幣或刷卡。</p>
+              <p>12/31 午餐在小樽（推薦海鮮丼、半雞、LeTAO／北菓樓甜點）、晚餐在三井 Outlet 美食街（拉麵、豚丼），建議先備好日幣或信用卡。</p>
             </li>
             <li>
-              <strong>🔋 2026 搭機行動電源新規定</strong>
-              <p>自 2026/04/08 起民航局規定，每人限帶 <strong>2 顆</strong>鋰電池行動電源，須隨身攜帶不可托運，且航程中全程禁止使用及充電。</p>
+              <strong>🔋 2026 搭機行動電源與安檢規定</strong>
+              <p>每人限帶 <strong>2 顆</strong>鋰電池行動電源，須放<strong>隨身包包</strong>不可托運，且航程中全程禁止使用及充電！隨身液體／凝膠（凡士林、護手霜、眼藥水等）單瓶須 <strong>100ml 以下</strong>並裝入 1 公升透明夾鏈袋；刮鬍刀、剪刀類請放托運行李；電子煙禁止入境。</p>
             </li>
             <li>
-              <strong>🛍️ 退稅與免稅包裝注意</strong>
-              <p>日本一般消費稅 10%，免稅商店累計滿日幣 <strong>5,000 元</strong>以上可出示護照辦理退稅；消耗品（藥妝、零食）免稅密封袋在出境前請勿拆封！</p>
+              <strong>🛍️ 行李額度與免稅退稅提醒</strong>
+              <p>虎航已含 <strong>20kg 托運 + 10kg 手提</strong>。免稅商店滿日幣 <strong>5,000 元</strong>可憑護照退稅，消耗品免稅密封袋出境前請勿拆封；布丁、果醬等液狀伴手禮請放托運。</p>
             </li>
             <li>
-              <strong>🧳 行李加購與液體提醒</strong>
-              <p>虎航團票已含 <strong>20kg 托運 + 10kg 手提</strong>。若買布丁、果醬、起司蛋糕抹醬或超過 100ml 保養品，務必放入托運行李！</p>
+              <strong>♨️ 日本泡溫泉禮儀與須知</strong>
+              <p>全裸入浴（勿穿泳裝或帶毛巾入池）、入池前先洗淨身體；空腹／飲酒後／飯後勿立即泡湯，每次以 <strong>15 分鐘</strong>為限，身上有紋身者不可進入大浴場。</p>
             </li>
             <li>
-              <strong>♨️ 溫泉泡湯小禮儀</strong>
-              <p>北海道溫泉為裸湯，入池前請先坐著將身體洗淨，長髮需盤起，毛巾不可浸入溫泉池中；泡完記得補充水分。</p>
+              <strong>🛡️ 保險與雪地安全提醒</strong>
+              <p>團費已含旅行業責任險（意外死殘 250 萬／意外醫療 10 萬實支實付），建議視需求自行加保旅平險與不便險。雪地行走請放慢腳步、避免穿牛仔褲，並隨時注意防寒保暖。</p>
             </li>
           </ul>
         </div>
