@@ -495,6 +495,39 @@ const ITINERARY_DATA = [
           "Hokkaido Loco Farm Village（1F 北海道農產與伴手禮選物店，超好買！）",
           "Clover Mall 2F Food Court（聚集北海道人氣美食的寬敞美食街）"
         ]
+      },
+      {
+        id: "d4-s6",
+        name: "跨年夜加碼：前往大通／狸小路／薄野交通 ＆ APA 飯店周邊",
+        visitType: "自由活動攻略",
+        visitClass: "special",
+        subtitle: "12/31 除夕晚間じょうてつ公車約 18:30 收班、地鐵無通宵，最推薦 3–4 人共乘計程車直達大通／薄野（約 16–20 分鐘、單趟約 ¥3,200–4,200）；若不想跑遠，飯店旁就有 24H 超商、超市、居酒屋與免費大浴場！",
+        mapQuery: "大通公園 札幌",
+        tip: "⚠️ 12/31 兩大提醒：① 白色燈樹節「大通公園主會場」12/25 已結束、電視塔 22:00 打烊，但旁邊「站前通／南一條通燈海」亮至 22:00–24:00，走 5 分鐘就能逛 24H MEGA 唐吉訶德狸小路店與薄野！② 超市（AEON／CO-OP／北海市場）除夕多提早於 18:00–20:00 打烊，僅 Lawson 等超商 24H；回程計程車建議 22:30–23:00 前叫車。",
+        quickLinks: [
+          { label: "大通公園", query: "大通公園 札幌" },
+          { label: "MEGA 唐吉訶德 狸小路 (24H)", query: "MEGAドン・キホーテ 札幌狸小路本店" },
+          { label: "薄野 Nikka 看板", query: "すすきの ニッカウヰスキー看板" },
+          { label: "Lawson 川沿4条 (24H)", query: "ローソン 札幌川沿4条店" },
+          { label: "北海市場 / CO-OP 超市", query: "コープさっぽろ ソシア店 川沿" },
+          { label: "AEON 札幌藻岩店", query: "イオン札幌藻岩店" }
+        ],
+        mustDo: [
+          "前往大通／薄野交通：去程請 APA 櫃檯代叫計程車最省事；回程用 GO 或 Uber App 輸入「アパホテル＆リゾート札幌（川沿4条2丁目）」，3–4 人分攤最划算不吹風",
+          "順遊大通周邊：沿站前通／南一條通賞冬季燈海，再步行 5 分鐘逛 24 小時營業的 MEGA 唐吉訶德狸小路本店補貨藥妝零食",
+          "留在飯店輕鬆跨年：先泡 APA 館內免費大浴場＆露天風呂，再到步行 2 分鐘的 Lawson 買碗「跨年蕎麥麵（年越しそば）」＋布丁應景跨年！",
+          "想吃宵夜或小酌：入住時可先向櫃檯確認飯店 1F「海へ」海鮮居酒屋或鄰近「和食處 とんでん」除夕當晚打烊時間"
+        ],
+        mustPhoto: [
+          "站前通／南一條通整排雪夜樹海點燈（12/31 晚上依然璀璨好拍）",
+          "薄野路口招牌「Nikka 威士忌大叔」巨型霓虹看板與雪地夜景",
+          "跨年夜戰利品大合照＋便利商店跨年蕎麥麵舉杯倒數紀念照"
+        ],
+        mustVisit: [
+          "大通／薄野區：站前通＆南一條通燈飾、札幌電視塔（至 22:00）、MEGA 唐吉訶德札幌狸小路本店（24H）、薄野拉麵與居酒屋",
+          "飯店館內＆步行 2–5 分鐘：APA 免費大浴場、飯店 1F「魚活鮮とあぶり焼 海へ」、Lawson 札幌川沿4条店（24H）、北海市場川沿店、CO-OP ソシア店、和食處 とんでん",
+          "飯店步行 10–15 分鐘：AEON 札幌藻岩店（大型超市、藥妝、百元商店，12/31 請留意提早打烊時間）"
+        ]
       }
     ]
   },
@@ -827,6 +860,18 @@ function renderItinerary() {
           .join("");
 
         const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(stop.mapQuery)}`;
+        const quickLinksHtml =
+          stop.quickLinks && stop.quickLinks.length
+            ? `<div class="quick-links-bar">
+                <span class="quick-links-label">📍 一鍵地圖導航：</span>
+                ${stop.quickLinks
+                  .map(
+                    (ql) =>
+                      `<a class="quick-map-chip" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ql.query)}" target="_blank" rel="noopener noreferrer">🗺️ ${ql.label}</a>`
+                  )
+                  .join("")}
+              </div>`
+            : "";
 
         return `
           <article class="stop-card">
@@ -844,6 +889,7 @@ function renderItinerary() {
               <a class="map-link" href="${mapUrl}" target="_blank" rel="noopener noreferrer">🗺️ Google 地圖</a>
             </div>
             ${stop.tip ? `<div class="stop-tip-banner"><strong>💡 在地小撇步：</strong>${stop.tip}</div>` : ""}
+            ${quickLinksHtml}
             <div class="rec-grid ${activeCategory !== "all" ? "single-col" : ""}">
               ${recBoxes}
             </div>

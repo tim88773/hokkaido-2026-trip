@@ -1131,6 +1131,46 @@ body {
   margin-bottom: 14px;
 }
 
+.quick-links-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  background: #f5f9ff;
+  border: 1px dashed #c5d9ef;
+  border-radius: 10px;
+}
+
+.quick-links-label {
+  font-size: 0.81rem;
+  font-weight: 800;
+  color: var(--navy-mid);
+  margin-right: 2px;
+}
+
+.quick-map-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: #ffffff;
+  border: 1px solid #c7d9ec;
+  color: var(--glacier-blue);
+  text-decoration: none;
+  font-size: 0.79rem;
+  font-weight: 700;
+  transition: background 0.18s, border-color 0.18s, transform 0.15s;
+}
+
+.quick-map-chip:hover {
+  background: var(--glacier-soft);
+  border-color: var(--glacier-blue);
+  transform: translateY(-1px);
+}
+
 /* 3 Recommendation Columns */
 .rec-grid {
   display: grid;
